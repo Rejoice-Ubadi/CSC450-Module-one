@@ -1,0 +1,12 @@
+BEGIN
+
+    // Display welcome message
+    OUTPUT "Welcome to this C++ Program"
+
+    // Display confirmation message
+    OUTPUT "I have corrected all errors for this program."
+
+    // End program
+    RETURN 0
+
+END

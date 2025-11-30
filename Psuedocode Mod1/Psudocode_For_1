@@ -1,0 +1,17 @@
+BEGIN
+
+    // Declare variables for the person's information
+    SET firstName = "John"
+    SET lastName = "Doe"
+    SET streetAddress = "123 Main Street"
+    SET city = "Fictionville"
+    SET zipCode = "12345"
+
+    // Display the information
+    OUTPUT "First Name: " + firstName
+    OUTPUT "Last Name: " + lastName
+    OUTPUT "Street Address: " + streetAddress
+    OUTPUT "City: " + city
+    OUTPUT "Zip Code: " + zipCode
+
+END

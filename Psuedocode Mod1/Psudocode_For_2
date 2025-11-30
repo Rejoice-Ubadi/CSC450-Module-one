@@ -1,0 +1,14 @@
+BEGIN
+
+    // Declare a variable to store money
+    SET myMoney = 1000.50
+
+    // Display messages to the user
+    OUTPUT "Please be sure to correct all syntax errors in this program"
+    OUTPUT "I have corrected all errors for this program."
+    OUTPUT "The total amount of money available is = " + myMoney
+
+    // End program
+    RETURN 0
+
+END
